@@ -1,1 +1,6 @@
-Welcome to the esp8266killer wiki!
+# 欢迎来到 esp8266杀手的wiki！
+
+本文档包含：
+* 购买指南
+* 刷写指南
+* 修改指南等。
